@@ -1,0 +1,570 @@
+baseURL : 'https://zukowicz.github.io/'
+languageCode : 'en-us'
+title : 'Zukowicz portfolio'
+theme : 'hugo-profile'
+
+
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
+  page:
+    - "HTML"
+    - "RSS"
+
+Paginate: 3
+enableRobotsTXT: true
+# disqusShortname: your-disqus-shortname
+# googleAnalytics: G-MEASUREMENT_ID
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+Menus:
+  main:
+    - identifier: blog
+      name: Blog
+      title: Blog posts
+      url: /blogs
+      weight: 1
+    - identifier: gallery
+      name: Gallery
+      title: Blog posts
+      url: /gallery
+      weight: 2
+    #Dropdown menu
+    # - identifier: dropdown
+    #   title: Example dropdown menu
+    #   name: Dropdown
+    #   weight: 3
+    # - identifier: dropdown1
+    #   title: example dropdown 1
+    #   name: example 1
+    #   url: /#
+    #   parent: dropdown
+    #   weight: 1
+    # - identifier: dropdown2
+    #   title: example dropdown 2
+    #   name: example 2
+    #   url: /#
+    #   parent: dropdown
+    #   weight: 2
+
+params:
+  customCSS: true
+  title: "Igor Zukowicz Portfolio"
+  description: Text about my cool site
+  # staticPath: ""  # The path to serve the static files from
+  favicon: "/fav.png"
+
+  # Whether to serve bootstrap css and js files from CDN or not. Can be set to true, "css" or "js" to choose between
+  # serving both, only the css, or only the js files through the CDN. Any other value will make so that CDN is not used.
+  # Note the lack of "" in true, it should be of boolean type.
+  useBootstrapCDN: false
+
+  # If you want to load dynamically responsive images from Cloudinary
+  # This requires your images to be uploaded + hosted on Cloudinary
+  # Uncomment and change YOUR_CLOUD_NAME to the Cloud Name in your Cloudinary console
+  # cloudinary_cloud_name: "YOUR_CLOUD_NAME"
+  
+  # Whether to add mathjax support on all pages. Alternatively, you can opt-in per page by adding `mathjax: true` in the frontmatter.
+  mathjax: false
+
+  # Whether the fade animations on the home page will be enabled
+  animate: true
+
+  theme:
+    # disableThemeToggle: true
+    # defaultTheme: "light" # dark
+
+  font:
+    fontSize: 1rem # default: 1rem
+    fontWeight: 400 # default: 400
+    lineHeight: 1.5 # default: 1.5
+    textAlign: left # default: left
+
+  # color preference
+  # color:
+  #   textColor:
+  #   secondaryTextColor:
+  #   backgroundColor:
+  #   secondaryBackgroundColor:
+  #   primaryColor:
+  #   secondaryColor:
+
+  #   darkmode:
+  #     textColor:
+  #     secondaryTextColor:
+  #     backgroundColor:
+  #     secondaryBackgroundColor:
+  #     primaryColor:
+  #     secondaryColor:
+
+  # If you want to customize the menu, you can change it here
+  navbar:
+    align: ms-auto # Left: ms-auto | center: mx-auto | right: me-auto | Default: ms-auto
+    brandLogo: "/fav.png" # Logo for the brand | default is the favicon variable
+    # showBrandLogo: false # Show brand logo in nav bar | default is true
+    brandName: "Serch my site" # Brand name for the brand | default is the title variable
+    disableSearch: false
+    # searchPlaceholder: "Search"
+    stickyNavBar:
+      enable : true
+      showOnScrollUp : true
+    menus:
+      disableAbout: false
+      disableExperience: false
+      disableEducation: false
+      disableProjects: false
+      disableAchievements: false
+      disableContact: false
+
+  # Hero
+  hero:
+    enable: true
+    intro: "Welcome to my site, my names is"
+    title: "Igor Zukowicz"
+    subtitle: "digital artist"
+    content: "I'm VFX artist, 3D moddeler and univeristy techer"
+    image: /images/me3.jpg
+    bottomImage:
+      enable: true
+    # roundImage: true # Make hero image circular | default false
+    button:
+      enable: true
+      name: "Resume"
+      url: "#"
+      download: true
+      newPage: false
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-github
+          url: https://github.com/gonzobmx/
+        - icon: fab fa-instagram
+          url: https://www.instagram.com/igor_zukowicz_art/
+        - icon: fab fa-artstation
+          url: https://www.artstation.com/igor_zukowicz
+        - icon: fab fab fa-behance
+          url: https://www.behance.net/zukovic#li
+        - icon: fab fa-linkedin-in
+          url: https://www.linkedin.com/in/igor-%C5%BCukowicz/
+
+      # customIcons:
+      #   - icon: /fav.png
+      #     url: "https://example.com"
+
+  # About
+  about:
+    enable: true
+    title: "About Me"
+    image: "/images/me2.jpg"
+    content: |-
+         I'm a visual effects artist as well as a 3D modeler and sculptor. I work in game dev in Unreal and Unity, using a wide range of software 
+         ( Houdini, Blender, Zbrush, Substance Package, and many others ). I’m an artist who loves new technologies, especially those connected to AR and VR.
+          I’m trying to grasp as much as I can from the graphic, not only from 3d, 
+          but also from 2D and traditional graphics. Additionally, I'm a university teacher coz I love to share my knowledge and passion. 
+    skills:
+      enable: false
+      title: "Here are a few technologies I've been working with recently:"
+      items:
+        - "HTML"
+        - "CSS"
+        - "JavaScript"
+        - "React"
+        - "Node"
+        - "Express"
+
+  # Experience
+  experience:
+    enable: true
+    # title: "Custom Name"
+    items:
+      - company: "One More Level"
+        companyUrl: "https://omlgames.com/"
+        job: "VFX Artist"
+        date: "2022-present"
+        content: "Taking part in two game projects. Getting experience in the field of VFX in Unreal, pirsuit to realiism  "
+        projects:
+          - title: "Ghostrunner "
+            year: "2023"
+            description: " Ghostrunner -Creating a wide range of effects - for cinematics, characters, environment, and vehicles in a realistic style.
+              Creating Blueprints with effects and tools for Env. artist, materials. Preparing flipbooks - Houdini, FluidNinja. Implementing VFXs into the game engine. "
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+          - title: Valor Mortis -
+            year: "2024"
+            description: "-Creating a wide range of effects - for cinematics, characters, environment, and vehicles in a realistic style.
+                     Creating Blueprints with effects and tools for Env. 
+                    artist, materials. Preparing flipbooks - Houdini, FluidNinja. Implementing VFXs into the game engine.  "
+
+      
+      - company: "KinHouse Studio"
+        companyUrl: "https://www.kinhouse.pl/"
+        job: "Co-director, VFX Artist, 3D Modeler"
+        date: "2020–present"
+        content: "Short overview about this collaboration."
+        projects:
+          - title: "Project A — Motion Loop Study"
+            year: "2025"
+            description: "A short note about concept, tools, intent."
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+          - title: "Project B — Installation Visuals"
+            year: "2024"
+            description: "Short description."
+          - title: "Project A — Motion Loop Study"
+            year: "2025"
+            description: "A short note about concept, tools, intent."
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+
+      - company: "Tate Multimedia"
+        companyUrl: "https://www.tatemultimedia.com/"
+        job: "VFX Artist, 3D Modeler"
+        date: "2021–2022"
+        content: "An exciting moment when I have started creating VFX and mastered my 3D skills in cartoon style.  "
+        projects:
+          - title: "Kao the Kangaroo"
+            year: "2022"
+            description: "Kao the Kangaroo -3D modeler and sculptor: preparing 3d assets in cartoon style for the environment, creating textures, 
+             implementing in the engine VFX: creating Niagara effects, flipbooks, textures, 
+             materials, Blueprints Technical: asset management system, Python scripts, optimization of the game"
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+         
+
+         
+      - company: "Poczta Polska"
+        companyUrl: "https://www.poczta-polska.pl/"
+        job: "2D Artist / Graphic Designer"
+        date: "2013-2020"
+        content: "Marketing - creation of marketing materials, banners, posters, leaflets, advertisement layouts for online and printed media;
+         Corporate graphic - infographics, instructions, corporate’s teaching materials, brand books, logo design;
+         Art - postcards, post stamps folders, illustrations, stamp design; "
+        projects:
+          - title: "Stamp "
+            year: "2025"
+            description: "A short note about concept, tools, intent."
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+
+          - title: "Wide range of marketing"
+            year: "2024"
+            description: "Short description."
+
+      - company: "Freelance"
+        #companyUrl: "https://example.com"
+        job: "Graphic Designer"
+        date: "2015–2019"
+        content: "Creation of a wide range of graphic designs from 2D area: brochures, logo designs, illustrations, banners, posters, 3D area: 3D models:
+           hard-surface & sculpts, renders, automotive part design"
+
+        projects:
+          - title: "Project A — Motion Loop Study"
+            year: "2025"
+            description: "A short note about concept, tools, intent."
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+          - title: "Project B — Installation Visuals"
+            year: "2024"
+            description: "Short description."
+          - title: "Project A — Motion Loop Study"
+            year: "2025"
+            description: "A short note about concept, tools, intent."
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+          - title: "Project A — Motion Loop Study"
+            year: "2025"
+            description: "A short note about concept, tools, intent."
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+
+      - company: "Univeristy Career"
+        #companyUrl: "https://example.com"
+        job: "University teacher"
+        date: "2019-present"
+        content: "Short overview about this collaboration."
+        projects:
+          - title: "Warsaw Film School"
+            year: "2025"
+            description: "3D modelling course (2023 - present) (Blender and Substance Painter course). Creating tutorials, didactic materials, and learning tasks. 
+             Supervision diplomas: VFX Course (2024): Unreal/Unity  basics of VFX art, material creation, emitters, simple logic  " 
+
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+          
+
+          - title: "Academy of Fine Arts in Warsaw "
+            year: "2025"
+            description: "A short note about concept, tools, intent."
+            media:
+              - src: "/images/projects/project-a/loop.gif"
+                alt: "Motion loop gif"
+              - src: "/images/projects/project-a/frame.png"
+                alt: "Still frame"
+            links:
+              - name: "Vimeo"
+                url: "https://vimeo.com/..."
+              - name: "Case study"
+                url: "https://..."
+          - title: "Project B — Installation Visuals"
+            year: "2024"
+            description: "Short description."
+
+
+      
+
+  # Education
+  education:
+    enable: true
+    # title: "Custom Name"
+    index: false
+    items:
+      - title: "Master - Graphic Design"
+        school:
+          name: "Academy of Fine Arts in Warsaw "
+          url: "https://example.org"
+        date: "2018"
+        content: |-
+            Graduated with honours. The diploma combines works from traditional techniques - press printing - and new technologies (photogrammetry, 3d modelling)
+
+      - title: "Master Managment "
+        school:
+          name: "Warsaw University of Technology"
+          url: "https://example.org"
+        date: "2015"
+        content: |-
+          Master's thesis - Analysis and appraisal of rebranding the Polish Post Office
+        featuredLink:
+          enable: true
+          name: "My academic record"
+          url: "https://example.com"
+
+      - title: "Bachelor Graphic Design"
+        school:
+          name: "Polish-Japanese Academy of Information Technology"
+          url: "https://example.org"
+          date: "2014 "
+          content: |-
+           bachelor thesis - Vanishing Warsaw - an artistic album containing photographs and paintings which depict the old buildings in Warsaw
+        featuredLink:
+          enable: true
+          url: "https://example.com"
+
+  # Achievements
+  achievements:
+    enable: true
+    title: "Skills overview"
+    items:
+      - title: VFX
+        content: particle effects, Pyro, water simulation, vellum simulation, RBD. Baking flipbooks with passes. Creating Blueprints, 
+         efficient and good-looking materials in UE. 
+         Experience with combining Houdini with Unreal Engine. Unity Vfx graph, material creation, and logic implementation.
+      #  url: https://example.com
+      #  image: /images/achievment.jpg
+
+      - title: Technical skills
+        content: knowledge and skills in Houdini VEX (working with geometry, attributes), Python - automation for Houdini (saving automation, nodes setup automation), 
+         Unreal (managing assets). Knowledge of HSLS and GLSL. ModerateC# skills and basic C++ .
+       # image: /images/achievment.jpg
+
+      - title: 3D modelling, sculpting
+        content:  hard surface, organic; for games and animation, also 3d printing/CNC; Knowledge about topology, model reduction, detail balance, composition 
+         Main tools Blender, Zbrush, Houdini, Inventor, 
+
+      #  url: "https://github.com/gurusabarish/hugo-profile"
+       # image: /images/achievment.jpg
+
+      - title: Texturing
+        content: Skills in procedural material creation, hand painting, in engine shaders. 
+         Knowledge in material creation workflow.  Main tools Substance package  
+
+      - title: Rendering
+        content:  Knowledge in performance, experience in composing, lighting, render layers, cryptomate, Blender, Houdini, AE, Davinci. 
+         Experience with cinematics in Unreal Engine. 
+       # url: https://example.com
+
+       
+      - title: 2D skills
+        content:  Solid artistic background. Skills in drawing, painting, analog/digital. 
+         Knowledge and experience in visual storytelling, concept art, design creation, and visual narration.
+
+  # projects
+  projects:
+    enable: true
+    # title: "Custom Name"
+    items:
+      - title: Ghostrunner
+        content: A highly customizable and mobile first Hugo template for personal portfolio and blog.
+        image: /images/projects/profile.png
+        featured:
+          name: Demo
+          link: https://hugo-profile.netlify.app
+        badges:
+          - "Hugo"
+          - "Bootstrap"
+          - "Javascript"
+        links:
+          - icon: fa fa-envelope
+            url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
+          - icon: fab fa-github
+            url: https://github.com/gurusabarish/hugo-profile
+          - icon: fab fa-twitter
+            url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
+
+      - title: Valor Mortis Demo
+        content: A web app to convert image to pdf, png to jpg, png to jpg and png to webp without database using django.
+        image: /images/projects/converter.jpg
+        featured:
+          name: Demo
+          link: https://django-converter.herokuapp.com
+        badges:
+          - "Django"
+          - "Bootstrap"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/gurusabarish/converter
+
+      - title: Kao The Kangaroo
+        content: A clean and simple Hugo template for personal portfolio and blog.
+        image: /images/projects/profile2.jpg
+        featured:
+          name: Demo V2
+          link: https://hugo-profile-2.netlify.app
+        badges:
+          - "Hugo"
+          - "Bootstrap"
+          - "Javascript"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/gurusabarish/HugoProfileV2
+
+  #Contact
+  contact:
+    enable: true
+    # title: "Custom Name"
+    content: My inbox is always open. Whether you have a question or just want to say hi, I’ll try my best to get back to you!
+    email: igor.zukowicz@gmail.com
+    btnName: Mail me
+    formspree:
+      enable: true # `contact.email` value will be ignored
+      formId: abcdefgh # Take it from your form's endpoint, like 'https://formspree.io/f/abcdefgh'
+      emailCaption: "Enter your email address"
+      messageCaption: "Enter your message here"
+
+  footer:
+    recentPosts:
+      path: "blogs"
+      count: 3
+      title: Recent Posts
+      enable: true
+      disableFeaturedImage: false
+    # socialNetworks:
+    #   github: https://github.com
+    #   linkedin: https://linkedin.com
+    #   twitter: https://twitter.com
+    #   instagram: https://instagram.com
+    #   facebook: https://facebook.com
+
+  # List pages like blogs and posts
+  listPages:
+    disableFeaturedImage: false
+
+  # Single pages like blog and post
+  singlePages:
+    readTime:
+      enable: true
+      content: "min read"
+    scrollprogress:
+      enable: true
+
+  # For translations
+  terms:
+    read: "Read"
+    toc: "Table Of Contents"
+    copyright: "All rights reserved"
+    pageNotFound: "Page not found"
+    emailText: "Check out this site"
+
+  datesFormat:
+    article: "Jan 2, 2006"
+    articleList: "Jan 2, 2006"
+    articleRecent: "Jan 2, 2006"
+
+  #customScripts: -| # You can add custom scripts which will be added before </body> tag
+  #  <script type="text/javascript"><!-- any script here --></script>

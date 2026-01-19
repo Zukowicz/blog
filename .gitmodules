@@ -1,0 +1,4 @@
+[submodule "blog/Zukowiczblog/public"]
+	path = blog/Zukowiczblog/public
+	url = https://github.com/Zukowicz/Zukowicz.github.io
+	branch = main

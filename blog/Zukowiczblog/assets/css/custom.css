@@ -1,0 +1,43 @@
+.experience-custom .accordion-button {
+  color: rgba(255,255,255,0.85);
+  letter-spacing: 0.03em;
+}
+
+.experience-custom .accordion-button.collapsed {
+  color: rgba(255,255,255,0.55);
+}
+
+.experience-custom .accordion-body {
+  color: rgba(255,255,255,0.8);
+  line-height: 1.6;
+}
+
+.experience-custom .accordion-item {
+  border-bottom: 1px solid rgb(194, 194, 194);
+}
+
+.experience-custom .accordion-button {
+  background-color: transparent !important;
+}
+
+.experience-custom .accordion-button::after {
+  filter: invert(1); /* makes arrow visible on dark background */
+}
+
+/* FORCE accordion header text to be visible (collapsed + open) */
+.experience-custom .accordion-button,
+.experience-custom .accordion-button span,
+.experience-custom .accordion-button * {
+  color: rgba(255,255,255,0.85) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Keep collapsed state slightly dimmer (still visible) */
+.experience-custom .accordion-button.collapsed,
+.experience-custom .accordion-button.collapsed span,
+.experience-custom .accordion-button.collapsed * {
+  color: rgba(255,255,255,0.70) !important;
+}
+
+
